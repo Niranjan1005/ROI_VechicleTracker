@@ -1,6 +1,6 @@
 # ROI_Vehicle_Detection
 
-**Version:** 0.1.0
+**Version:** 1.0.0
 
 See [CHANGELOG](CHANGELOG.md) for details on releases and updates.
 
