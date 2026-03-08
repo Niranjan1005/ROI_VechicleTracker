@@ -1,0 +1,26 @@
+version: "3.9"
+
+services:
+  ROI_Vehicle_Detection:
+    container_name: roi_vehicle_detection
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: ROI_Vehicle_Detection:latest
+    
+    volumes:
+      - logs:/app/logs        
+      - output:/app/output
+    environment:
+      - PYTHONUNBUFFERED=1
+    command: ["python", "-m", "main"]
+    restart: unless-stopped
+    logging:
+      driver: "json-file"
+      options:
+        max-size: "10m"
+        max-file: "3"
+        
+volumes:
+  logs:
+  output:

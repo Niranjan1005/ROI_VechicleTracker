@@ -1,0 +1,53 @@
+{
+    "video": {
+        "input_path": "input/input2.mp4",
+        "output_path": "output/output.mp4",
+        "polygon_roi": [
+            [
+                342,
+                68
+            ],
+            [
+                495,
+                54
+            ],
+            [
+                607,
+                184
+            ],
+            [
+                671,
+                302
+            ],
+            [
+                714,
+                464
+            ],
+            [
+                722,
+                543
+            ],
+            [
+                86,
+                508
+            ],
+            [
+                296,
+                230
+            ],
+            [
+                326,
+                183
+            ]
+        ]
+    },
+    "model": {
+        "model_path": "model/yolov8m.pt",
+        "confidence_threshold": 0.5,
+        "iou_threshold": 0.5
+        },
+    "logging": {
+        "level": "INFO",
+        "console": true
+    }
+}
